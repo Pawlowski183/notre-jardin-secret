@@ -1,0 +1,232 @@
+.product[data-couple-app] .carnet-extra {
+  min-width: 0;
+  display: grid;
+  align-items: start;
+  justify-items: start;
+  gap: 12px;
+}
+
+.product[data-couple-app] .carnet-extra :is(h3, h4) {
+  margin: 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.product[data-couple-app] .carnet-extra h3 {
+  font-size: 1.2rem;
+  font-weight: 690;
+  letter-spacing: -.025em;
+}
+
+.product[data-couple-app] .carnet-extra button:is(:disabled, [aria-disabled="true"]) {
+  cursor: wait;
+  opacity: .7;
+}
+
+.product[data-couple-app] .carnet-voices,
+.product[data-couple-app] .carnet-export {
+  border-top: 1px solid var(--glass-line);
+  padding-top: 12px;
+  margin-top: 3px;
+}
+
+.product[data-couple-app] .carnet-export > .button,
+.product[data-couple-app] .carnet-voices > .button {
+  min-height: 44px;
+  padding-block: 4px;
+}
+
+.product[data-couple-app] .carnet-voice-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.product[data-couple-app] .carnet-voice {
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid var(--glass-line);
+  border-radius: 12px;
+  background: var(--velours-glass);
+}
+
+.product[data-couple-app] .carnet-extra .carnet-voice h4 {
+  margin-bottom: 5px;
+  color: var(--accent);
+  font-size: .86rem;
+  font-weight: 700;
+}
+
+.product[data-couple-app] .carnet-extra-form {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.product[data-couple-app] .carnet-extra-form > label,
+.product[data-couple-app] .carnet-extra-form legend {
+  font-weight: 660;
+}
+
+.product[data-couple-app] .carnet-extra-form :is(input:not([type]), select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--page);
+  color: var(--ink);
+  font: inherit;
+}
+
+.product[data-couple-app] .carnet-extra-form select:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.product[data-couple-app] .carnet-extra-form textarea { resize: vertical; }
+
+.product[data-couple-app] .carnet-extra-form fieldset {
+  margin: 0;
+  min-inline-size: 0;
+  padding: 0;
+  border: 0;
+}
+
+.product[data-couple-app] .carnet-extra-form legend {
+  padding: 0;
+  margin-block-end: 6px;
+}
+
+.product[data-couple-app] .carnet-extra :is(input[type="checkbox"], input[type="radio"]) {
+  margin: 0;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+
+.product[data-couple-app] .carnet-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  line-height: 1.36;
+  cursor: pointer;
+}
+
+.product[data-couple-app] .carnet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.product[data-couple-app] .carnet-wishes {
+  max-width: 660px;
+  gap: 17px;
+}
+
+.product[data-couple-app] .carnet-extra-surface {
+  padding: clamp(12px, 3vw, 22px);
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius);
+  background: var(--velours-glass), var(--surface);
+}
+
+.product[data-couple-app] .carnet-wish-modes { display: grid; gap: 6px; }
+
+.product[data-couple-app] .carnet-wish-mode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 6px 9px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  line-height: 1.36;
+  cursor: pointer;
+}
+
+.product[data-couple-app] .carnet-wish-mode:has(input:checked) {
+  border-color: var(--glass-line);
+  background: var(--wash);
+}
+
+.product[data-couple-app] .carnet-wish-mode .meta { display: block; }
+.product[data-couple-app] .carnet-wish-group { width: 100%; }
+.product[data-couple-app] .carnet-wish-group h2 { font-size: clamp(1.25rem, 3vw, 1.6rem); }
+
+.product[data-couple-app] .carnet-wish-list {
+  display: grid;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--glass-line);
+}
+
+.product[data-couple-app] .carnet-wish {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  min-height: 50px;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--glass-line);
+}
+
+.product[data-couple-app] .carnet-wish-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.product[data-couple-app] .carnet-wish-copy .meta { margin-top: 2px; }
+.product[data-couple-app] .carnet-wish-copy .carnet-check:has(input:checked) > span { text-decoration: line-through; }
+
+.product[data-couple-app] .carnet-wish .carnet-remove {
+  width: max-content;
+  min-height: 44px;
+  padding: 0 6px;
+  font-size: .82rem;
+}
+
+.product[data-couple-app] .carnet-export-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 91px), 1fr));
+  gap: 7px;
+}
+
+.product[data-couple-app] .carnet-export-choices .meta { margin-bottom: 6px; }
+
+.product[data-couple-app] .carnet-export-choice {
+  min-width: 0;
+  overflow: clip;
+  border: 1px solid var(--glass-line);
+  border-radius: 9px;
+  background: var(--velours-glass);
+  cursor: pointer;
+}
+
+.product[data-couple-app] .carnet-export-choice:has(input:checked),
+.product[data-couple-app] .carnet-export-choice:has(input:focus-visible) {
+  border-color: var(--accent);
+}
+
+.product[data-couple-app] .carnet-export-choice .carnet-check {
+  padding: 2px 6px;
+  gap: 5px;
+  font-size: .83rem;
+}
+
+.product[data-couple-app] .carnet-export-grid img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1.4;
+  object-fit: cover;
+  background: var(--wash);
+}
+
+.product[data-couple-app] .carnet-export-preview .carnet-export-grid img { border-radius: 8px; }

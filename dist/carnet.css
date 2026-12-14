@@ -1,0 +1,45 @@
+.product[data-couple-app] .lock { text-decoration: none; }
+.carnet-menu { padding-top: 12px; }
+.carnet-menu .app-demo { padding-top: 8px; }
+.carnet-menu .text-link { font-size: .9rem; }
+.carnet-setup {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 20px;
+  padding: clamp(14px, 3vw, 22px);
+  max-width: 720px;
+  border: 1px solid var(--glass-line);
+  border-radius: var(--radius);
+  background: var(--velours-glass), var(--surface);
+  box-shadow: inset 0 1px 0 var(--velours-shine);
+}
+.carnet-setup .form-error { grid-column: 1 / -1; }
+.carnet-sync { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding-top: 12px; color: var(--muted); }
+.carnet-partner, .carnet-invite { display: grid; min-width: 0; gap: 10px; }
+.carnet-invite .button { justify-self: start; }
+.carnet-photo-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.carnet-place summary { display: list-item; min-height: 44px; align-content: center; color: var(--accent); }
+.carnet-place[open] .entry-trip-fields { margin-top: 8px; }
+.carnet-edit { margin-block: 4px 0; }
+.product[data-couple-app] .detail-head {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  padding-inline-start: 8px;
+  border-radius: 9px;
+  background: var(--surface);
+}
+.carnet-delete { display: grid; gap: 8px; border-top: 1px solid var(--glass-line); padding-top: 12px; }
+.carnet-delete .form-actions { justify-content: flex-start; }
+.product[data-couple-app] .button:disabled { cursor: default; opacity: .73; }
+.product[data-couple-app] select:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+@media (max-width: 560px) {
+  .carnet-setup { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+  .carnet-delete .form-actions { flex-wrap: wrap; }
+}
+
+@media (min-width: 821px) {
+  #entry-camera, label[for="entry-camera"] { display: none; }
+}

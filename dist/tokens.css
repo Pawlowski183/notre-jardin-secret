@@ -1,0 +1,87 @@
+@font-face {
+  font-family: "Rethink Sans";
+  src: url("./assets/rethink-sans.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+:root {
+  --swatch: #6d5a61;
+  --swatch-light: #78636b;
+  --swatch-deep: #625057;
+  --page: #fbf5f2;
+  --page-end: #eadde1;
+  --surface: #fff9f7;
+  --wash: #f0e3e7;
+  --ink: #392b31;
+  --muted: #635159;
+  --line: #dac8cf;
+  --accent: var(--swatch-deep);
+  --on-accent: #fff8f8;
+  --focus: var(--swatch-deep);
+  --error: #9c2c27;
+  --scrim: #30242da3;
+  --studio: #e9dfe3;
+  --studio-selected: #fbf5f7;
+  --studio-ink: #44373d;
+  --studio-muted: #5b4b53;
+  --studio-line: #d4c3cb;
+  --glass-line: #fdf2f7b8;
+  --glass-shadow: #4a2d4229;
+  --glass-opacity: 84%;
+  --glass-blur: 14px;
+  --globe-sea: #e4eee6;
+  --globe-rim: #b9d1c7;
+  --globe-land: #f1ecda;
+  --globe-edge: #929e8b;
+  --globe-grid: #a0bcb1;
+  --globe-visited: #92502e;
+  --globe-photo: #38644f;
+  --globe-selection: #263d32;
+  --font-ui: "Rethink Sans", "Segoe UI", Arial, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-ledger: "Segoe UI", Arial, sans-serif;
+  --space: clamp(18px, 4vw, 58px);
+  --measure: 1260px;
+  --radius: 20px;
+  --micro: 150ms;
+}
+
+.product[data-theme="atlas"] {
+  --page: #f6f3ef;
+  --page-end: #e4dbe0;
+  --surface: #fcf8f6;
+  --wash: #ebe1e4;
+  --line: #d9cbd0;
+}
+
+.product[data-theme="chronologie"] {
+  --page: #f6f1f3;
+  --page-end: #e5dce2;
+  --surface: #fcf8fa;
+  --wash: #ede3e9;
+  --line: #d8cbd3;
+  --font-display: var(--font-ledger);
+}
+
+.product[data-audience="couple"] {
+  --page: #f2e7ec;
+  --page-end: #d5c1cb;
+  --surface: #fbf2f6;
+  --wash: #e9d9e2;
+  --line: #ceb9c4;
+  --accent: #59434f;
+  --glass-opacity: 86%;
+  --font-display: var(--font-ui);
+}
+
+.product[data-theme="atlas"][data-audience="couple"] {
+  --page: #eee6e9;
+  --page-end: #cec1c7;
+}
+
+.product[data-theme="chronologie"][data-audience="couple"] {
+  --page: #f1e8ed;
+  --page-end: #daccd5;
+}
