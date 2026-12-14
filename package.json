@@ -1,0 +1,13 @@
+{
+  "name": "notre-jardin-secret",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/preview.mjs",
+    "test": "node --test server/carnet.test.mjs"
+  }
+}

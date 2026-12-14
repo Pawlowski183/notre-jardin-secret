@@ -1,0 +1,6 @@
+/dist/.openai/
+/dist/server/
+/.local/
+/.openai/hosting.json
+/.env*
+/.dev.vars*
